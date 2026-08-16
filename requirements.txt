@@ -1,0 +1,35 @@
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+
+# Phase 1 - Classical ML
+xgboost
+lightgbm
+shap
+imbalanced-learn
+
+# Phase 2 - Time series
+statsmodels
+pmdarima
+
+# Phase 3 - NLP / Deep Learning
+tensorflow
+torch
+transformers
+nltk
+
+# Phase 4 - Computer Vision
+opencv-python
+Pillow
+
+# Phase 5 - Recommenders / RL
+scikit-surprise
+gymnasium
+
+# Dashboard
+streamlit
+plotly
